@@ -7,6 +7,7 @@ import os
 from pathlib import Path
 
 # The one word: 14 characters, within the 1-280 character limit.
+# Verified run: entry.txt is exactly 14 bytes, no trailing newline.
 LINE = 'Defenestration'
 
 
